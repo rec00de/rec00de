@@ -9,5 +9,5 @@ industry: Fintech
 day_job:  [Java, Spring Boot, React, TypeScript]
 
 after_hours:
-  interests: [LLMs, Agentic Systems, RAG, AI Evals]
+  interests: [Python, LLMs, Agentic Systems, RAG, AI Evals]
 ```
