@@ -6,5 +6,7 @@ role:     Fullstack Developer
 industry: Fintech
 day_job:  [Java, Spring Boot, React, TypeScript]
 ```
-💼 I build reliable, well-tested web systems where money and correctness matter
+````markdown
+💼 I build reliable, well-tested web systems where money and correctness matter<br>
 🤖 Now applying that same discipline to LLM systems: grounding, verification and evaluation
+````
