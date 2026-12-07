@@ -7,6 +7,6 @@ industry: Fintech
 day_job:  [Java, Spring Boot, React, TypeScript]
 ```
 ````markdown
-💼 I build reliable, well-tested web systems where money and correctness matter<br>
+💼 I build reliable, well-tested web systems where money and correctness matter
 🤖 Now applying that same discipline to LLM systems: grounding, verification and evaluation
 ````
