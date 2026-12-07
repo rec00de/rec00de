@@ -7,8 +7,7 @@ Hi, I'm Bartek 👋
 role:     Fullstack Developer
 industry: Fintech
 day_job:  [Java, Spring Boot, React, TypeScript]
+
+after_hours:
+  interests: [LLMs, Agentic Systems, RAG, AI Evals]
 ```
-````markdown
-💼 I build reliable, well-tested web systems where money and correctness matter
-🤖 Now applying that same discipline to LLM systems: grounding, verification and evaluation
-````
